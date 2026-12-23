@@ -11,14 +11,6 @@ The applications shown here complement the separate [INSIGHT operational intelli
 
 Monitors network performance at regular intervals, recording download speed, latency and low-performance indications in a timestamped log.
 
-## Robot Dreams
-
-A desktop visual experimentation application exploring generative patterns, animation and artificial intelligence concepts.
-
-## Taxi Routing
-
-A routing application for exploring taxi journeys and route planning.
-
 ## Audio Spectrum
 
 A desktop audio analysis and visualisation application displaying the frequency spectrum of sound.
